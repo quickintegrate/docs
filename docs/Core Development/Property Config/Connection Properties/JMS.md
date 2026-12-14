@@ -88,6 +88,21 @@ The publish and subscribe model allows a sender to publish messages to a specifi
             <td>&lt;server-host&gt;</td>
         </tr>
         <tr>
+            <td>Connection Timeout</td>
+            <td>The maximum time to establish the initial TCP connection and AMQP handshake with the broker.</td>
+            <td>10000 (ms)</td>
+        </tr>
+        <tr>
+            <td>Read Timeout</td>
+            <td>The maximum time to wait for incoming data or protocol frames from the broker before timing out.</td>
+            <td>20000 (ms)</td>
+        </tr>
+        <tr>
+            <td>Send Timeout</td>
+            <td>The maximum time to write outgoing bytes to the socket or receive a publish acknowledgment.</td>
+            <td>10000 (ms)</td>
+        </tr>
+        <tr>
             <td>Port</td>
             <td>A port is a virtual point where network connections start and end.</td>
             <td>5672</td>
